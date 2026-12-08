@@ -4,8 +4,8 @@
   homebrew = {
     enable = true;
     onActivation = {
-      autoUpdate = true;
-      upgrade = true;
+      autoUpdate = false;
+      upgrade = false;
       cleanup = "none"; # Changed to "none" to allow slow/manual migration of packages without auto-uninstalling
     };
     casks = [
