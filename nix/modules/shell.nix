@@ -68,8 +68,8 @@
     glow
     imagemagick
     opentofu
-    taskwarrior3
-    taskwarrior-tui
+    # taskwarrior3
+    # taskwarrior-tui
     toipe
     tree
     watch
